@@ -148,16 +148,113 @@ Docker · Kubernetes · RabbitMQ · CI/CD · Git · Testes automatizados · APIs
 
 ## Projetos em destaque
 
-- **[SporTickets](https://www.sportickets.com.br/)**: venda de ingressos para eventos esportivos, com checkout e painel do organizador. APIs em NestJS, regras de disponibilidade e emissão de ingressos, telas em Next.js.
-- **Cortex** ([Play Store](https://play.google.com/store/apps/details?id=com.besx.core) · [App Store](https://apps.apple.com/us/app/cortex-app/id6449041878)): app de monitoramento IoT com séries temporais, detecção de anomalias e alarmes. React Native e Expo.
-- **[Nacional Go](https://app.nacionalgo.com.br/)**: transporte e logística veicular, com área do cliente, e-commerce e acompanhamento de ordens. PHP, React e MySQL.
-- **[Base 3](https://base3edu.com.br/)**: gestão acadêmica para escolas e cursos, com geração de relatórios com LLM a partir das avaliações e informações dos alunos. APIs em NestJS e interfaces em React.
-- **RosaBet** ([back-end](https://github.com/LucasHARosa/BE-RosaBet) · [front-end](https://github.com/LucasHARosa/FE-RosaBet)): apostas esportivas e cassino. FastAPI em arquitetura limpa, SQLAlchemy async, PostgreSQL, Redis pub/sub, odds ao vivo via WebSocket e front em Next.js.
-- **Daily Diet** ([back-end](https://github.com/LucasHARosa/BE-Daily-Diet) · [app](https://github.com/LucasHARosa/APP-Daily-Diet)): acompanhamento de dieta com app React Native e API em Go, JWT, PostgreSQL e estimativa de calorias com Google Gemini.
+### SporTickets
+*Full-Stack · Projeto real* · [sportickets.com.br](https://www.sportickets.com.br/)
 
-Outros projetos reais: [Mouv Brasil](https://www.mouvbrasil.com/), [Vale Energia](https://hml.valeenergia.site), [DubPay](https://dubpay.com.br/), [Studio Cole](https://studiocole.com.br/), [Anac Arquitetura](https://anacotrim.com.br/) e Arthos ([Play Store](https://play.google.com/store/apps/details?id=com.lucash_rosa.remapp) · [App Store](https://apps.apple.com/br/app/arthos/id6526462876)).
+Plataforma de venda de ingressos para eventos esportivos, com checkout para o torcedor e painel de gestão para o organizador. Fui responsável pelas APIs em NestJS, pelas regras de disponibilidade e emissão de ingressos e pelas telas em Next.js.
 
-Projetos acadêmicos e de IA: TCC de visão computacional para inspeção de solda com YOLOv8 ([repositório](https://github.com/LucasHARosa/UnB-TCC-IA)) e estudos de redes neurais para classificação, regressão, CNNs e robustez a ruído.
+`NestJS` `Next.js` `TypeScript`
+
+### Cortex
+*Mobile · IoT · Projeto real* · [Play Store](https://play.google.com/store/apps/details?id=com.besx.core) · [App Store](https://apps.apple.com/us/app/cortex-app/id6449041878)
+
+App de monitoramento IoT publicado nas lojas. Recebe as leituras de sensores na nuvem, exibe séries temporais em gráficos, sinaliza anomalias como vazamentos e permite configurar alarmes. Fui responsável pelas telas, pela integração com a API de telemetria e pela publicação na Play Store e na App Store.
+
+`React Native` `Expo` `TypeScript`
+
+### Nacional Go
+*Full-Stack · Logística · Projeto real* · [app.nacionalgo.com.br](https://app.nacionalgo.com.br/)
+
+Sistema de transporte e logística veicular, com área do cliente, e-commerce e acompanhamento das ordens de transporte em todo o território nacional. Atuei no back-end em PHP e no front-end em React, implementando funcionalidades, integrações entre sistemas e ajustes de regras de negócio.
+
+`PHP` `React` `MySQL`
+
+### Base 3
+*Full-Stack · Educação · IA · Projeto real* · [base3edu.com.br](https://base3edu.com.br/)
+
+Sistema de gestão acadêmica para escolas e cursos: cadastro de turmas e alunos, acompanhamento de desempenho e geração de relatórios com LLM a partir das avaliações e informações dos alunos. Atuei nas APIs em NestJS e na modelagem das entidades acadêmicas, além das interfaces em React.
+
+`NestJS` `React` `TypeScript` `LLM`
+
+### RosaBet
+*Back-end e Web · Projeto pessoal* · [back-end](https://github.com/LucasHARosa/BE-RosaBet) · [front-end](https://github.com/LucasHARosa/FE-RosaBet)
+
+Plataforma de apostas esportivas e cassino online. A API em FastAPI segue arquitetura limpa em camadas (API, Aplicação, Domínio e Infraestrutura), com SQLAlchemy 2.0 async, PostgreSQL e Redis para cache e pub/sub. As odds ao vivo chegam via WebSocket, atualizadas a cada 5 segundos; a liquidação das apostas roda automaticamente em background; e o sistema tem autenticação JWT e depósitos PIX simulados. O front-end em Next.js consome esses dados em tempo real.
+
+`FastAPI` `Python` `SQLAlchemy` `PostgreSQL` `Redis` `WebSocket` `Next.js`
+
+### Daily Diet
+*Back-end e Mobile · Projeto pessoal* · [back-end](https://github.com/LucasHARosa/BE-Daily-Diet) · [app](https://github.com/LucasHARosa/APP-Daily-Diet)
+
+Acompanhamento de dieta e refeições diárias, com app mobile em React Native (Expo) e API REST em Go. O back-end tem arquitetura em camadas, autenticação JWT e PostgreSQL, calcula as métricas de progresso do usuário e estima as calorias das refeições com IA via Google Gemini.
+
+`Go` `PostgreSQL` `JWT` `React Native` `Expo` `Google Gemini`
+
+---
+
+## Outros projetos reais
+
+### DubPay
+*Fintech · Full-Stack* · [dubpay.com.br](https://dubpay.com.br/)
+
+Fintech de pagamentos com checkout, gestão de transações e área do cliente. No back-end em Java e PHP/Laravel, atuei nos fluxos de checkout, no processamento e na conciliação de transações e nas integrações com gateways, usando RabbitMQ no processamento assíncrono. No front-end, em Next.js e Vite, modernizei as aplicações web, com ganho de aproximadamente 60% no desempenho em relação à versão anterior.
+
+`Java` `PHP` `Laravel` `RabbitMQ` `Next.js` `React` `Vite` `TypeScript`
+
+### Mouv Brasil
+*Full-Stack · Eventos* · [mouvbrasil.com](https://www.mouvbrasil.com/)
+
+Venda e gestão de ingressos para eventos, com criação de eventos, lotes, checkout e painel do organizador. Atuei no back-end em NestJS (APIs REST, regras de negócio de lotes e pedidos e modelagem de dados) e no front-end em Next.js.
+
+`NestJS` `Next.js` `TypeScript` `PostgreSQL`
+
+### Vale Energia
+*Full-Stack · Energia* · [valeenergia.site](https://hml.valeenergia.site)
+
+Sistema web para pagamento de contas de energia e aquisição de vales-energia, com painel para que empresas parceiras cadastrem e acompanhem suas campanhas. Atuei no back-end em Node.js e no front-end em React com Vite.
+
+`Node.js` `React` `Vite`
+
+### Arthos
+*Mobile · Controle de acesso* · [Play Store](https://play.google.com/store/apps/details?id=com.lucash_rosa.remapp) · [App Store](https://apps.apple.com/br/app/arthos/id6526462876)
+
+App de controle de acesso publicado nas lojas, usado para gerenciar permissões de entrada em salas, prédios e áreas restritas. Fui responsável pelas telas, pela integração com a API de credenciais e pela publicação na Play Store e na App Store.
+
+`React Native` `Expo`
+
+### Studio Cole
+*Front-end · Site institucional* · [studiocole.com.br](https://studiocole.com.br/)
+
+Site institucional de um escritório de arquitetura, com portfólio de projetos e páginas de serviços. Desenvolvido em Next.js com foco em renderização estática, otimização de imagens e SEO.
+
+`Next.js` `TypeScript`
+
+### Anac Arquitetura
+*Front-end · Site institucional* · [anacotrim.com.br](https://anacotrim.com.br/)
+
+Site institucional de um escritório de arquitetura, com portfólio de projetos e páginas de serviços. Desenvolvido em Next.js, com foco em performance de carregamento e SEO.
+
+`Next.js` `React` `TypeScript`
+
+---
+
+## Projetos acadêmicos e de IA
+
+### TCC: IA para Soldagem
+*Visão computacional · UnB* · [repositório](https://github.com/LucasHARosa/UnB-TCC-IA)
+
+Trabalho de conclusão do curso de Engenharia Mecatrônica na UnB: detecção e classificação de padrões em cordões de solda por visão computacional. Treinei modelos YOLOv8 sobre um conjunto de imagens de soldagem para automatizar a inspeção de qualidade na manufatura.
+
+`Python` `YOLOv8` `CNN`
+
+### Estudos de redes neurais
+
+- **[Classificação](https://github.com/LucasHARosa/IA-Classification)**: comparação de arquiteturas e hiperparâmetros, com avaliação por acurácia sobre um conjunto de dados rotulado.
+- **[Regressão](https://github.com/LucasHARosa/IA-Regression)**: previsão de valores contínuos, cobrindo treinamento, validação e análise do erro do modelo.
+- **[Redes convolucionais](https://github.com/LucasHARosa/IA-Convolution)**: CNNs aplicadas a imagens, com extração de características, classificação e análise dos mapas de ativação.
+- **[Robustez a ruído](https://github.com/LucasHARosa/IA-Ruidos)**: aplicação de diferentes tipos e intensidades de ruído nas entradas e medição da degradação da acurácia.
+
+`Python` `Redes Neurais` `CNN`
 
 ---
 
