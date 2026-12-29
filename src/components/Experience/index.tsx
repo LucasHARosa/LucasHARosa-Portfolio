@@ -6,12 +6,6 @@ import { Tag } from "@/components/ui/Tag";
 import { listaExperiencias } from "@/data/data";
 import { cn } from "@/lib/utils";
 
-/** Separa "Cargo · Foco" em duas linhas. */
-function splitTitle(title: string) {
-  const [role, ...focus] = title.split(" · ");
-  return { role, focus: focus.join(", ") };
-}
-
 export function Experience() {
   const [open, setOpen] = useState<number | null>(0);
   const reduce = useReducedMotion();
@@ -25,11 +19,10 @@ export function Experience() {
       <ol className="border-t border-line">
         {listaExperiencias.map((exp, i) => {
           const isOpen = open === i;
-          const { role, focus } = splitTitle(exp.title);
           const panelId = `experiencia-${i}`;
 
           return (
-            <li key={exp.subtitle} className="border-b border-line">
+            <li key={`${exp.subtitle}-${exp.title}`} className="border-b border-line">
               <h3>
                 <button
                   type="button"
@@ -45,8 +38,8 @@ export function Experience() {
                     {exp.subtitle}
                   </span>
                   <span className="col-start-2 mt-1 text-[0.9375rem] leading-snug text-dim md:col-start-auto md:mt-0">
-                    <span className="text-ink">{role}</span>
-                    {focus && <span className="block">{focus}</span>}
+                    <span className="text-ink">{exp.title}</span>
+                    <span className="mt-1 block font-mono text-label">{exp.period}</span>
                   </span>
                   <span
                     aria-hidden="true"
@@ -74,6 +67,11 @@ export function Experience() {
                       <p className="max-w-read text-[0.9375rem] leading-relaxed text-dim md:col-start-2">
                         {exp.description}
                       </p>
+                      <ul className="max-w-read list-disc space-y-2 pl-4 text-[0.9375rem] leading-relaxed text-dim marker:text-line-strong md:col-start-2">
+                        {exp.highlights.map((item) => (
+                          <li key={item}>{item}</li>
+                        ))}
+                      </ul>
                       <div className="flex flex-wrap gap-1.5 md:col-start-2">
                         {exp.tags.map((tag) => (
                           <Tag key={tag}>{tag}</Tag>

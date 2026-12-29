@@ -13,9 +13,9 @@ Engenheiro Mecatrônico pela Universidade de Brasília (UnB)
 
 ## Perfil
 
-Sou Engenheiro Mecatrônico pela UnB e Software Engineer Full-Stack. Trabalho nas três camadas de um produto: back-end com Java/Spring Boot, Node.js/NestJS, Python/FastAPI e Go; web com React, Next.js e TypeScript; e mobile com React Native e Expo.
+Sou Engenheiro Mecatrônico pela UnB e Software Engineer Full-Stack. Trabalho nas três camadas de um produto: back-end com Node.js/NestJS, Java (Spring Boot e Quarkus), PHP/Laravel, Python/FastAPI e Go; web com React, Next.js e Angular; e mobile com React Native e Flutter.
 
-Atuei em produtos de fintech, energia, logística, esportes, educação e sistemas industriais, com responsabilidade sobre arquitetura, APIs REST, regras de negócio, modelagem de dados, performance e segurança. No caminho, também trabalhei com mensageria (RabbitMQ), cache e pub/sub com Redis, containers com Docker e Kubernetes, CI/CD, WebSockets, SSE, OCR e automações com IA e N8N.
+Atuei em produtos de fintech, energia, logística, esportes, educação e sistemas industriais, com responsabilidade sobre arquitetura, APIs REST, regras de negócio, modelagem de dados, performance e segurança. No caminho, também trabalhei com mensageria (RabbitMQ e Kafka), cache e pub/sub com Redis, containers com Docker e Kubernetes, CI/CD, WebSockets, SSE, OCR e automações com IA e N8N.
 
 Tenho base em sistemas embarcados e IoT, que é de onde vem meu interesse por performance e por entender o sistema de ponta a ponta. Me candidato tanto a vagas de Software Engineer e Full-Stack quanto a posições específicas de Back-end, Java, React ou React Native.
 
@@ -24,81 +24,133 @@ Tenho base em sistemas embarcados e IoT, que é de onde vem meu interesse por pe
 | **Formação** | Engenharia Mecatrônica, UnB |
 | **Atuação** | Back-end, Web e Mobile |
 | **Setores** | Fintech, energia, logística, esportes, educação e indústria |
-| **Trajetória** | 10 experiências profissionais |
+| **Trajetória** | Cerca de 5 anos de experiência |
 
 ---
 
 ## Experiências profissionais
 
-### OctoLuna · Founder & Desenvolvedor Full-Stack
-*Back-end, Web e Mobile*
+### R5 Inteligência Digital · Desenvolvedor Full Stack
+*out 2026 – atual*
 
-Presto serviços de desenvolvimento pela minha própria software house. Atuo na arquitetura e no desenvolvimento de APIs REST, integrações com serviços externos, gateways de pagamento (Pagar.me, Mercado Pago), automações de processos, modelagem de banco de dados e deploy em cloud (Heroku, Vercel, AWS S3), além das aplicações web e mobile que consomem essas APIs.
+Responsável pela manutenção evolutiva de 16 sistemas internos, com foco em disponibilidade, segurança e qualidade técnica.
 
-`NestJS` `Node.js` `Next.js` `React Native` `PostgreSQL` `Docker`
+- Mantenho e evoluo os sistemas com Java (Spring Boot e Quarkus), PHP/Laravel e Go no back-end, Angular no front-end web e Flutter.
+- Evoluo o front-end de 13 sistemas em Angular, das versões mais recentes (21 e 22) a legados no Angular 10, com novas funcionalidades, correções e melhorias de segurança.
+- Elevei o SLA dos sistemas de 95% para 99,8% e reduzi em cerca de 40% os incidentes em produção.
+- Implementei integração orientada a eventos com Kafka e padronizei o deploy em Kubernetes, reduzindo em cerca de 50% o tempo de deploy.
+- Reforcei a segurança das aplicações, eliminando 100% das vulnerabilidades críticas apontadas nas análises de segurança.
 
-### Power Pick · Desenvolvedor Full-Stack
-*Arquitetura, APIs e Web*
+`Java` `Spring Boot` `Quarkus` `PHP` `Laravel` `Go` `Angular` `Flutter` `Kafka` `Kubernetes`
 
-Responsável pela arquitetura e pelo desenvolvimento de uma plataforma de comparação de tarifas e serviços de energia. No back-end em NestJS, defini a estrutura em módulos, as APIs REST, as regras de negócio da comparação e a modelagem de dados, usando Redis para cache das consultas e integrações com provedores externos. No front-end, estruturei a aplicação em Next.js com SSR e SEO, participando das decisões técnicas do produto. Integrei também um chatbot que orienta o usuário e o direciona aos fluxos relevantes.
+### PowerPick · Desenvolvedor Full Stack
+*jan 2026 – nov 2026*
 
-`NestJS` `Node.js` `Next.js` `PostgreSQL` `Redis` `TypeScript`
+Plataforma de comparação de tarifas e serviços de energia, em que fui responsável pela arquitetura e pelo desenvolvimento de ponta a ponta.
 
-### DubPay · Desenvolvedor Full-Stack
-*Fintech, Pagamentos e Web*
+- Defini a arquitetura API-first em Node.js e NestJS, consumida por parceiros e concessionárias, com acesso multiempresa: credenciais por parceiro, isolamento de dados (multi-tenant), RBAC e LGPD.
+- Modelei o banco em PostgreSQL desde o início do produto e usei Redis para cache, reduzindo em cerca de 70% o tempo de resposta das comparações.
+- Desenvolvi web scraping das tarifas de mais de 10 concessionárias e o front-end em Next.js com SSR e SEO.
+- Integrei um chatbot com LLM em produção, com proteção contra prompt injection, restrição de escopo e tool calling.
+- Escrevi testes com Jest no pipeline de CI, com cerca de 70% de cobertura nas regras de negócio.
 
-Desenvolvimento e manutenção de uma fintech de pagamentos. Atuei nos fluxos de checkout, no processamento e na conciliação de transações e nas integrações com gateways, trabalhando no back-end em Java e PHP/Laravel e nas aplicações web em React e Next.js. Mensageria com RabbitMQ para o processamento assíncrono das transações, containers com Docker e Kubernetes, monitoramento das aplicações e pipelines de CI/CD. Participei também da migração da infraestrutura da AWS para o GCP com o serviço em produção.
+`Node.js` `NestJS` `Next.js` `TypeScript` `PostgreSQL` `Redis` `LLM` `Jest` `CI/CD`
 
-`Java` `PHP` `Laravel` `Next.js` `React` `RabbitMQ` `Docker` `Kubernetes` `CI/CD`
+### Nacional GO · Desenvolvedor Full Stack
+*jul 2025 – jan 2026*
 
-### Nacional GO · Desenvolvedor Full-Stack
-*Web, Mobile e Automações*
+E-commerce e sistemas web de uma empresa de logística veicular, com liderança técnica do canal digital.
 
-Desenvolvi e mantive o sistema web interno da empresa de logística veicular: back-end em PHP, front-end em React, novas funcionalidades, ajustes de regras de negócio e integrações entre sistemas. Desenvolvi também o aplicativo dos motoristas em React Native, usado na operação de transporte, e automações de processos internos com N8N e IA. Criei uma solução de OCR para leitura e conferência de placas dos veículos da operação e atuei na liderança técnica do e-commerce da empresa.
+- Liderei as decisões técnicas e estratégicas do e-commerce, criando um canal digital que gera cerca de 80 leads por dia.
+- Desenvolvi os fluxos de aquisição, contratação e pagamento com PHP e React, integrando 2 gateways de pagamento (Pix, cartão e boleto).
+- Implementei SEO, GEO e rastreamento de conversões, com cerca de 40% mais tráfego orgânico em 6 meses, e Sentry no front-end, com cerca de 40% menos erros em produção.
+- Automatizei processos internos com IA e n8n, economizando cerca de 15 horas por semana de trabalho manual.
 
-`PHP` `React` `React Native` `N8N` `OCR` `MySQL`
+`PHP` `React` `Pagamentos` `SEO` `Sentry` `n8n`
 
-### Grupo Bseen · Desenvolvedor Full-Stack
-*Back-end, Web e Mobile*
+### Nacional GO · Desenvolvedor Mobile
+*set 2024 – jul 2025*
 
-Desenvolvimento do MVP de uma plataforma de gestão de energia. No back-end em FastAPI, criei endpoints, regras de negócio, autenticação, integrações com serviços externos, fluxos de pagamento e leitura de faturas com OCR. No front-end e no mobile, implementei os painéis administrativos e as telas que consomem essas APIs.
+Aplicativo de acompanhamento de cargas usado pelos motoristas da operação logística.
 
-`FastAPI` `Python` `React` `React Native` `OCR` `PostgreSQL`
+- Desenvolvi em React Native o app usado por cerca de 2.000 motoristas, publicado nas lojas Android e iOS, com acompanhamento de cargas em tempo real, geolocalização e recálculo de rotas.
+- Reduzi em cerca de 30% os chamados de suporte manual com o acompanhamento em tempo real.
+- Criei uma solução de OCR para leitura de placas, reduzindo a conferência de cerca de 5 minutos para menos de 1 minuto por veículo.
 
-### MarjoSports · Desenvolvedor Full-Stack
-*Back-end e Mobile*
+`React Native` `Android` `iOS` `Geolocalização` `OCR`
 
-No back-end, trabalhei com Python/Django na evolução dos microsserviços da plataforma, nas integrações com APIs e nas regras de negócio, implementando comunicação em tempo real com WebSockets e Server-Sent Events (SSE) para a atualização contínua dos dados. No mobile, mantive os apps existentes em Kotlin e fui responsável pela criação do novo aplicativo em React Native, substituindo a base defasada.
+### DubPay · Desenvolvedor Full Stack
+*mar 2025 – out 2025*
 
-`Python` `Django` `Microsserviços` `React Native` `Kotlin` `WebSocket` `SSE`
+Fintech de pagamentos com gateway próprio, em que atuei em checkout, pagamentos, conciliação e validação de usuários.
+
+- Desenvolvi serviços back-end, front-end e microsserviços com Node.js, React/Next.js, PHP/Laravel e RabbitMQ, em APIs que movimentam cerca de 100 mil transações por dia.
+- Implementei webhooks idempotentes e processamento assíncrono, reduzindo em cerca de 30% as divergências na conciliação.
+- Reestruturei a validação de usuários (KYC e antifraude) e participei da auditoria do software do gateway.
+- Modernizei o front-end com nova identidade visual, cerca de 60% mais desempenho e testes em Vitest.
+- Participei da migração da AWS para o GCP sem indisponibilidade para os clientes, com Docker, Kubernetes e CI/CD.
+
+`Node.js` `PHP` `Laravel` `React` `Next.js` `RabbitMQ` `Docker` `Kubernetes` `AWS` `GCP` `CI/CD`
+
+### MarjoSports · Desenvolvedor Full Stack
+*jan 2024 – set 2024*
+
+Plataforma esportiva com apps em produção e back-end em microsserviços.
+
+- Desenvolvi do zero um novo app em React Native, substituindo uma base legada, e mantive 3 apps em produção.
+- Evoluí os microsserviços em Python/Django, com pagamentos, conciliação e tempo real via WebSockets e SSE, suportando picos de cerca de 10 mil usuários simultâneos.
+- Reestruturei os contratos das APIs, simplificando o consumo pelos apps, e escrevi testes com Jest.
+
+`Python` `Django` `Microsserviços` `React Native` `WebSocket` `SSE` `Jest`
 
 ### Grupo Orion · Desenvolvedor Mobile
-*Arquitetura React Native e IoT*
+*fev 2023 – jan 2024*
 
-Desenvolvi e defini a arquitetura de aplicações mobile cross-platform para automação predial e IoT. Os apps consomem dados de sensores em tempo real e exibem métricas operacionais das áreas monitoradas. Atuei na estrutura dos projetos, nas interfaces, na integração com as APIs de telemetria, no tratamento dos dados em tempo real e na publicação nas lojas Android e iOS.
+Aplicações mobile para monitoramento de automação predial e dispositivos IoT.
 
-`React Native` `Expo` `IoT` `TypeScript` `Android` `iOS`
+- Liderei tecnicamente o desenvolvimento dos apps em React Native e Expo, com dados de sensores em tempo real integrados às APIs de telemetria na Azure.
+- Configurei repositório e pipeline de build no Azure DevOps, com testes em Jest.
+- Publiquei os apps nas lojas Android e iOS, entre eles o Cortex.
 
-### Asset Tecnologia e Dados · Desenvolvedor Full-Stack
-*Back-end Java e Mobile*
+`React Native` `Expo` `IoT` `Azure` `CI/CD` `Jest`
 
-Sistema de gestão industrial voltado à otimização de processos de chão de fábrica. No back-end com Java e Spring Boot, criei e mantive APIs REST, implementei regras de negócio e integrações entre sistemas. No mobile, desenvolvi funcionalidades em React Native para os operadores de fábrica, integrando com sensores e equipamentos industriais.
+### Asset Tecnologia e Dados · Desenvolvedor Full Stack
+*mai 2022 – dez 2023*
 
-`Java` `Spring Boot` `React Native` `MySQL` `APIs REST`
+Sistema de gestão industrial voltado aos processos de fábrica.
 
-### Ministério das Comunicações · Estagiário
-*Back-end Java e Dados*
+- Desenvolvi APIs e regras de negócio em Java/Spring Boot para um sistema de gestão industrial, com integração entre sistemas.
+- Implementei funcionalidades mobile em React Native, ampliando o acesso aos processos da fábrica.
 
-Atuei no programa de inclusão de internet em escolas públicas de áreas afastadas. Desenvolvi e mantive serviços back-end em Java para os sistemas do programa e trabalhei na integração e consolidação de bases de dados com Python e SQL, além de relatórios em Power BI para apoiar a tomada de decisão.
+`Java` `Spring Boot` `React Native` `APIs REST`
 
-`Java` `Python` `SQL` `PostgreSQL` `Power BI`
+### Ministério das Comunicações · Estagiário em Desenvolvimento
+*mai 2021 – mai 2022*
+
+Programa de conectividade em escolas públicas.
+
+- Desenvolvi soluções back-end em Java para os sistemas do programa.
+- Automatizei a análise e a integração de bases de dados com Python e SQL, mapeando a conexão e a estrutura das escolas para apoiar as decisões de implementação.
+
+`Java` `Python` `SQL`
 
 ### Mecajun · Desenvolvedor de Projetos
-*Automação, IoT e Embarcados*
+*jan 2020 – jul 2021*
 
-Projetos de automação residencial e predial com microcontroladores, sensores e dispositivos integrados. Cobri o ciclo completo: levantamento de requisitos, prototipação, desenvolvimento de firmware em C/C++, testes e entrega.
+Automação residencial e predial na empresa júnior de Engenharia Mecatrônica da UnB.
 
-`C++` `IoT` `Microcontroladores` `Arduino` `Automação`
+- Desenvolvi projetos de automação residencial e predial com microcontroladores, sensores e firmware em C/C++, do levantamento de requisitos à entrega.
+
+`C++` `IoT` `Microcontroladores` `Automação`
+
+### Mecajun · Analista de Negócios
+*jul 2019 – dez 2020*
+
+Atendimento a clientes e gestão de contratos e projetos.
+
+- Levantei requisitos com clientes e acompanhei contratos e projetos, traduzindo necessidades de negócio em soluções técnicas.
+
+`Requisitos` `Gestão de projetos`
 
 ---
 
@@ -108,9 +160,10 @@ Projetos de automação residencial e predial com microcontroladores, sensores e
 
 | Tecnologia | O que faço | Ferramentas relacionadas |
 |---|---|---|
-| **Java** | APIs REST com Spring Boot, regras de negócio, integração entre sistemas e persistência com JPA. Experiência em contextos industriais, fintech e sistemas governamentais. | Spring Boot, Spring Web, Spring Data JPA, Spring Security, Hibernate, PostgreSQL, DB2 |
+| **Java** | APIs REST com Spring Boot e Quarkus, regras de negócio, integração orientada a eventos e persistência com JPA. Experiência em sistemas internos, industriais e governamentais. | Spring Boot, Quarkus, Kafka, Spring Web, Spring Data JPA, Spring Security, Hibernate, PostgreSQL, DB2 |
 | **Node.js** | APIs e serviços com autenticação JWT, filas de mensageria, WebSockets, microsserviços e integração com bancos relacionais e NoSQL. | NestJS, Express, TypeORM, Prisma, Socket.io, JWT, RabbitMQ, PostgreSQL, MongoDB |
 | **NestJS** | Back-end modular: arquitetura em camadas, SOLID, injeção de dependência, guards, interceptors e pipes, persistência via TypeORM ou Prisma e documentação por Swagger. | TypeScript, Node.js, JWT, TypeORM, Prisma, Swagger, PostgreSQL, Redis |
+| **PHP** | APIs com Laravel, fluxos de contratação e checkout, integração com gateways de pagamento, filas e evolução de sistemas legados. | Laravel, Eloquent, Composer, MySQL, PostgreSQL, RabbitMQ |
 | **Python** | APIs, automações e soluções de IA. FastAPI e Django, análise de dados, visão computacional e integração com modelos de machine learning. | FastAPI, Django, Pandas, Numpy, Scikit-Learn, TensorFlow, PyTorch, N8N |
 | **FastAPI** | APIs REST assíncronas e documentadas: autenticação, SQLAlchemy async, OCR, integração com gateways de pagamento e microsserviços em Python. | Python, Pydantic, SQLAlchemy, PostgreSQL, Redis, JWT, Docker, Swagger |
 | **Go** | Serviços com foco em concorrência e baixa latência: APIs REST em camadas, autenticação JWT e integração com PostgreSQL. | Gin, Fiber, GORM, PostgreSQL, Docker, gRPC |
@@ -121,6 +174,7 @@ Projetos de automação residencial e predial com microcontroladores, sensores e
 |---|---|---|
 | **React** | Hooks, Context API, gerenciamento de estado, componentização e padrões de organização para bases de código grandes. | Next.js, Styled Components, Redux, TypeScript, Tailwind CSS, Framer Motion, Vite, Jest |
 | **Next.js** | SSR, SSG e ISR com atenção a performance, SEO e Core Web Vitals em plataformas de alto tráfego. | React, TypeScript, Vercel, App Router, API Routes |
+| **Angular** | Evolução de sistemas do Angular 10 às versões 21 e 22: novas funcionalidades, correções e melhorias de segurança. | TypeScript, RxJS, Angular CLI, Angular Router |
 | **TypeScript** | No front e no back: tipos genéricos, utility types, decorators e tipagem compartilhada entre camadas. | React, Node.js, NestJS, Next.js |
 
 ### Mobile
@@ -128,6 +182,7 @@ Projetos de automação residencial e predial com microcontroladores, sensores e
 | Tecnologia | O que faço | Ferramentas relacionadas |
 |---|---|---|
 | **React Native** | Apps cross-platform para Android e iOS com Expo: integração com APIs e sensores, dados em tempo real e publicação nas lojas. | Expo, Native Base, React Navigation, Gesture Handler, Reanimated |
+| **Flutter** | Manutenção e evolução de aplicativos, com integração às APIs dos sistemas que eles atendem. | Dart, Material Design, Android, iOS |
 
 ### Embarcados e versionamento
 
@@ -142,11 +197,18 @@ PostgreSQL · DB2 · MongoDB · Redis
 
 ### Infra e engenharia
 
-Docker · Kubernetes · RabbitMQ · CI/CD · Git · Testes automatizados · APIs REST · Microsserviços · SOLID
+Docker · Kubernetes · AWS · GCP · RabbitMQ · Kafka · CI/CD · Git · Testes automatizados · APIs REST · Microsserviços · SOLID
 
 ---
 
 ## Projetos em destaque
+
+### Alto
+*Full-Stack · Mobilidade · Projeto real* · [alto.com.br](https://alto.com.br/)
+
+Plataforma digital de compra, venda e transporte de veículos em todo o Brasil. O cliente cota, contrata, paga e acompanha o transporte online, e a plataforma está evoluindo para um marketplace de carros, com anúncios e serviços para quem compra e vende.
+
+`Next.js` `React`
 
 ### SporTickets
 *Full-Stack · Projeto real* · [sportickets.com.br](https://www.sportickets.com.br/)
@@ -197,32 +259,46 @@ Acompanhamento de dieta e refeições diárias, com app mobile em React Native (
 ### DubPay
 *Fintech · Full-Stack* · [dubpay.com.br](https://dubpay.com.br/)
 
-Fintech de pagamentos com checkout, gestão de transações e área do cliente. No back-end em Java e PHP/Laravel, atuei nos fluxos de checkout, no processamento e na conciliação de transações e nas integrações com gateways, usando RabbitMQ no processamento assíncrono. No front-end, em Next.js e Vite, modernizei as aplicações web, com ganho de aproximadamente 60% no desempenho em relação à versão anterior.
+Fintech de pagamentos com checkout, gestão de transações e área do cliente. No back-end em Node.js e PHP/Laravel, atuei nos fluxos de checkout, no processamento e na conciliação de transações e nas integrações com gateways, usando RabbitMQ no processamento assíncrono. No front-end, em Next.js e Vite, modernizei as aplicações web, com ganho de aproximadamente 60% no desempenho em relação à versão anterior.
 
-`Java` `PHP` `Laravel` `RabbitMQ` `Next.js` `React` `Vite` `TypeScript`
+`Node.js` `PHP` `Laravel` `RabbitMQ` `Next.js` `React` `Vite` `TypeScript`
 
 ### Mouv Brasil
-*Full-Stack · Eventos* · [mouvbrasil.com](https://www.mouvbrasil.com/)
+*Full-Stack · Eventos*
 
 Venda e gestão de ingressos para eventos, com criação de eventos, lotes, checkout e painel do organizador. Atuei no back-end em NestJS (APIs REST, regras de negócio de lotes e pedidos e modelagem de dados) e no front-end em Next.js.
 
 `NestJS` `Next.js` `TypeScript` `PostgreSQL`
 
 ### Vale Energia
-*Full-Stack · Energia* · [valeenergia.site](https://hml.valeenergia.site)
+*Full-Stack · Energia*
 
 Sistema web para pagamento de contas de energia e aquisição de vales-energia, com painel para que empresas parceiras cadastrem e acompanhem suas campanhas. Atuei no back-end em Node.js e no front-end em React com Vite.
 
 `Node.js` `React` `Vite`
 
 ### Arthos
-*Mobile · Controle de acesso* · [Play Store](https://play.google.com/store/apps/details?id=com.lucash_rosa.remapp) · [App Store](https://apps.apple.com/br/app/arthos/id6526462876)
+*Mobile · Controle de acesso*
 
 App de controle de acesso publicado nas lojas, usado para gerenciar permissões de entrada em salas, prédios e áreas restritas. Fui responsável pelas telas, pela integração com a API de credenciais e pela publicação na Play Store e na App Store.
 
 `React Native` `Expo`
 
-### Studio Cole
+### Rosa Studio
+*Front-end · Estúdio de sites* · [rosastudio.com.br](https://rosastudio.com.br/)
+
+Meu estúdio de sites e páginas de vendas sob medida, com exemplos navegáveis por nicho, edição ao vivo das páginas de vendas e blog, com foco em velocidade e SEO.
+
+`Next.js` `React`
+
+### Colli Studio
+*Front-end · Página de vendas* · [collistudio.com.br](https://www.collistudio.com.br/)
+
+Página de vendas de uma biblioteca com mais de 1.000 blocos 3D para SketchUp, com visualizador 3D, comparação dos pacotes, checkout pela Hotmart e página de afiliados.
+
+`Next.js` `React`
+
+### Studio Colê
 *Front-end · Site institucional* · [studiocole.com.br](https://studiocole.com.br/)
 
 Site institucional de um escritório de arquitetura, com portfólio de projetos e páginas de serviços. Desenvolvido em Next.js com foco em renderização estática, otimização de imagens e SEO.
@@ -240,14 +316,14 @@ Site institucional de um escritório de arquitetura, com portfólio de projetos 
 
 ## Projetos acadêmicos e de IA
 
-### TCC: IA para Soldagem
+### IA: Inspeção de Soldagem (TCC)
 *Visão computacional · UnB* · [repositório](https://github.com/LucasHARosa/UnB-TCC-IA)
 
 Trabalho de conclusão do curso de Engenharia Mecatrônica na UnB: detecção e classificação de padrões em cordões de solda por visão computacional. Treinei modelos YOLOv8 sobre um conjunto de imagens de soldagem para automatizar a inspeção de qualidade na manufatura.
 
 `Python` `YOLOv8` `CNN`
 
-### Estudos de redes neurais
+### IA: Estudos de redes neurais
 
 - **[Classificação](https://github.com/LucasHARosa/IA-Classification)**: comparação de arquiteturas e hiperparâmetros, com avaliação por acurácia sobre um conjunto de dados rotulado.
 - **[Regressão](https://github.com/LucasHARosa/IA-Regression)**: previsão de valores contínuos, cobrindo treinamento, validação e análise do erro do modelo.

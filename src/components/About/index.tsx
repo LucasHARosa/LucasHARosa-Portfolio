@@ -1,10 +1,9 @@
 import foto from "@/assets/profile.jpg";
 import { Section } from "@/components/ui/Section";
-import { listaExperiencias } from "@/data/data";
 
 const PARAGRAPHS = [
-  "Prazer! Sou Engenheiro Mecatrônico pela UnB e Software Engineer Full-Stack. Trabalho nas três camadas de um produto: back-end com Java/Spring Boot, Node.js/NestJS, Python/FastAPI e Go; web com React, Next.js e TypeScript; e mobile com React Native e Expo.",
-  "Atuei em produtos de fintech, energia, logística, esportes, educação e sistemas industriais, com responsabilidade sobre arquitetura, APIs REST, regras de negócio, modelagem de dados, performance e segurança. No caminho, também trabalhei com mensageria (RabbitMQ), cache e pub/sub com Redis, containers com Docker e Kubernetes, CI/CD, WebSockets, SSE, OCR e automações com IA e N8N.",
+  "Prazer! Sou Engenheiro Mecatrônico pela UnB e Software Engineer Full-Stack. Trabalho nas três camadas de um produto: back-end com Node.js/NestJS, Java (Spring Boot e Quarkus), PHP/Laravel, Python/FastAPI e Go; web com React, Next.js e Angular; e mobile com React Native e Flutter.",
+  "Atuei em produtos de fintech, energia, logística, esportes, educação e sistemas industriais, com responsabilidade sobre arquitetura, APIs REST, regras de negócio, modelagem de dados, performance e segurança. No caminho, também trabalhei com mensageria (RabbitMQ e Kafka), cache e pub/sub com Redis, containers com Docker e Kubernetes, CI/CD, WebSockets, SSE, OCR e automações com IA e N8N.",
   "Tenho base em sistemas embarcados e IoT, que é de onde vem meu interesse por performance e por entender o sistema de ponta a ponta. Me candidato tanto a vagas de Software Engineer e Full-Stack quanto a posições específicas de Back-end, Java, React ou React Native.",
 ];
 
@@ -17,7 +16,7 @@ const FACTS = [
   },
   {
     key: "Trajetória",
-    value: `${listaExperiencias.length} experiências profissionais`,
+    value: "Cerca de 5 anos de experiência",
   },
 ];
 

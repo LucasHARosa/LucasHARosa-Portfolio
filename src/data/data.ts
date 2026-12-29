@@ -42,7 +42,7 @@ export const listaProjetos: ProjetosProps[] = [
     descricao:
       "Acompanhamento de dieta e refeições diárias, com app mobile em React Native (Expo) e API REST em Go. Back-end com arquitetura em camadas, autenticação JWT, PostgreSQL, cálculo das métricas de progresso e estimativa de calorias com IA via Google Gemini.",
     tags: ["Go", "PostgreSQL", "React Native", "Expo", "JWT"],
-    imagem: "/imagens/dailydiet.png",
+    imagem: "/imagens/dailydiet.webp",
     Link: "",
     LinkGit: "https://github.com/LucasHARosa/BE-Daily-Diet",
     LinkGitBack: "https://github.com/LucasHARosa/BE-Daily-Diet",
@@ -61,6 +61,17 @@ export const listaProjetos: ProjetosProps[] = [
   //   LinkGit: "",
   //   tipo: ["principais", "backend"],
   // },
+  {
+    id: 27,
+    titulo: "Alto",
+    descricao:
+      "Plataforma digital de compra, venda e transporte de veículos em todo o Brasil. O cliente cota, contrata, paga e acompanha o transporte online, e a plataforma está evoluindo para um marketplace de carros, com anúncios e serviços para quem compra e vende. Stack: Next.js, React.",
+    tags: ["Projeto Real", "NextJs", "React"],
+    imagem: "/imagens/alto.webp",
+    Link: "https://alto.com.br/",
+    LinkGit: "",
+    tipo: ["principais", "fullstack", "frontend"],
+  },
   {
     id: 3,
     titulo: "SporTickets",
@@ -85,7 +96,7 @@ export const listaProjetos: ProjetosProps[] = [
     LinkGit: "",
     LinkGoogle: "",
     LinkApple: "",
-    tipo: ["principais", "fullstack", "backend", "frontend"],
+    tipo: ["fullstack", "backend", "frontend"],
   },
   {
     id: 7,
@@ -93,7 +104,7 @@ export const listaProjetos: ProjetosProps[] = [
     descricao:
       "App mobile de monitoramento IoT publicado na Play Store e na App Store. Recebe leituras de sensores na nuvem, exibe séries temporais em gráficos, sinaliza anomalias como vazamentos e permite configurar alarmes. Fui responsável pelas telas, pela integração com a API de telemetria e pela publicação nas lojas. Stack: React Native, Expo, TypeScript.",
     tags: ["Projeto Real", "React Native", "Expo"],
-    imagem: "/imagens/cortex.png",
+    imagem: "/imagens/cortex.webp",
     Link: "",
     LinkGit: "",
     LinkGoogle: "https://play.google.com/store/apps/details?id=com.besx.core",
@@ -101,8 +112,30 @@ export const listaProjetos: ProjetosProps[] = [
     tipo: ["principais", "mobile"],
   },
   {
+    id: 28,
+    titulo: "Rosa Studio",
+    descricao:
+      "Meu estúdio de sites e páginas de vendas sob medida, para empresas e para quem vende cursos e produtos digitais. O site reúne exemplos navegáveis por nicho, edição ao vivo das páginas de vendas e blog, com foco em velocidade e SEO. Stack: Next.js, React.",
+    tags: ["Projeto Real", "NextJs", "React", "SEO"],
+    imagem: "/imagens/rosastudio.webp",
+    Link: "https://rosastudio.com.br/",
+    LinkGit: "",
+    tipo: ["frontend"],
+  },
+  {
+    id: 29,
+    titulo: "Colli Studio",
+    descricao:
+      "Página de vendas de uma biblioteca com mais de 1.000 blocos 3D para SketchUp, voltada a arquitetos e designers de interiores. Tem visualizador 3D para girar os blocos antes da compra, comparação dos pacotes, checkout pela Hotmart e página de afiliados. Stack: Next.js, React.",
+    tags: ["Projeto Real", "NextJs", "React", "3D"],
+    imagem: "/imagens/collistudio.webp",
+    Link: "https://www.collistudio.com.br/",
+    LinkGit: "",
+    tipo: ["frontend"],
+  },
+  {
     id: 17,
-    titulo: "TCC: IA para Soldagem",
+    titulo: "IA: Inspeção de Soldagem (TCC)",
     descricao:
       "Trabalho de conclusão do curso de Engenharia Mecatrônica na UnB: detecção e classificação de padrões em cordões de solda por visão computacional. Treinei modelos YOLOv8 sobre um conjunto de imagens de soldagem para automatizar a inspeção de qualidade na manufatura. Stack: Python, YOLOv8, CNN.",
     tags: ["CNN", "TCC", "YOLOV8"],
@@ -118,7 +151,7 @@ export const listaProjetos: ProjetosProps[] = [
       "Venda e gestão de ingressos para eventos, com criação de eventos, lotes, checkout e painel do organizador. Atuei no back-end em NestJS (APIs REST, regras de negócio de lotes e pedidos e modelagem de dados) e no front-end em Next.js. Stack: NestJS, Next.js, TypeScript, PostgreSQL.",
     tags: ["Projeto Real", "NextJs", "NestJS"],
     imagem: "/imagens/mouv.png",
-    Link: "https://www.mouvbrasil.com/",
+    Link: "",
     LinkGit: "",
     LinkGoogle: "",
     LinkApple: "",
@@ -144,7 +177,7 @@ export const listaProjetos: ProjetosProps[] = [
       "Sistema web para pagamento de contas de energia e aquisição de vales-energia, com painel para empresas parceiras cadastrarem e acompanharem campanhas. Atuei no back-end em Node.js e no front-end em React com Vite. Stack: Node.js, React, Vite.",
     tags: ["Projeto Real", "React", "Vite", "NodeJS"],
     imagem: "/imagens/valeenergia.png",
-    Link: "https://hml.valeenergia.site",
+    Link: "",
     LinkGit: "",
     LinkGoogle: "",
     LinkApple: "",
@@ -154,8 +187,8 @@ export const listaProjetos: ProjetosProps[] = [
     id: 1,
     titulo: "DubPay",
     descricao:
-      "Fintech de pagamentos com checkout, gestão de transações e área do cliente. No back-end em Java e PHP/Laravel, atuei nos fluxos de checkout, no processamento e na conciliação de transações e nas integrações com gateways, com RabbitMQ no processamento assíncrono. No front-end, em Next.js e Vite, modernizei as aplicações web com melhoria de aproximadamente 60% no desempenho em relação à versão anterior. Stack: Java, PHP, Laravel, RabbitMQ, Next.js, React, Vite, TypeScript.",
-    tags: ["Projeto Real", "Java", "PHP", "RabbitMQ", "NextJs", "Vite", "React App"],
+      "Fintech de pagamentos com checkout, gestão de transações e área do cliente. No back-end em Node.js e PHP/Laravel, atuei nos fluxos de checkout, no processamento e na conciliação de transações e nas integrações com gateways, com RabbitMQ no processamento assíncrono. No front-end, em Next.js e Vite, modernizei as aplicações web com melhoria de aproximadamente 60% no desempenho em relação à versão anterior. Stack: Node.js, PHP, Laravel, RabbitMQ, Next.js, React, Vite, TypeScript.",
+    tags: ["Projeto Real", "NodeJS", "PHP", "Laravel", "RabbitMQ", "NextJs", "Vite", "React App"],
     imagem: "/imagens/dubpay.png",
     Link: "https://dubpay.com.br/",
     LinkGit: "",
@@ -165,11 +198,11 @@ export const listaProjetos: ProjetosProps[] = [
   },
   {
     id: 23,
-    titulo: "Studio Cole",
+    titulo: "Studio Colê",
     descricao:
       "Site institucional de um escritório de arquitetura, com portfólio de projetos e páginas de serviços. Desenvolvi o site em Next.js com foco em renderização estática, otimização de imagens e SEO. Stack: Next.js, TypeScript.",
     tags: ["Projeto Real", "NextJs", "TypeScript"],
-    imagem: "/imagens/studiocole.png",
+    imagem: "/imagens/studiocole.webp",
     Link: "https://studiocole.com.br/",
     LinkGit: "",
     LinkGoogle: "",
@@ -198,9 +231,8 @@ export const listaProjetos: ProjetosProps[] = [
     imagem: "/imagens/Arthos.png",
     Link: "",
     LinkGit: "",
-    LinkGoogle:
-      "https://play.google.com/store/apps/details?id=com.lucash_rosa.remapp",
-    LinkApple: "https://apps.apple.com/br/app/arthos/id6526462876",
+    LinkGoogle: "",
+    LinkApple: "",
     tipo: ["mobile"],
   },
   {
@@ -209,7 +241,7 @@ export const listaProjetos: ProjetosProps[] = [
     descricao:
       "App mobile para montar treinos e registrar evolução física: cadastro de exercícios por grupo muscular, séries e histórico de execuções. Stack: React Native, TypeScript, Styled Components.",
     tags: ["React Native", "TypeScript", "Styled Components"],
-    imagem: "/imagens/gyntrain.png",
+    imagem: "/imagens/gymtrain.webp",
     Link: "",
     LinkGit: "https://github.com/LucasHARosa/Gym-Train",
     tipo: ["mobile", "academicos"],
@@ -220,7 +252,7 @@ export const listaProjetos: ProjetosProps[] = [
     descricao:
       "App mobile de previsão do tempo consumindo uma API pública de meteorologia. O foco do projeto foi qualidade de código: cobertura de testes unitários e de componentes com Jest. Stack: React Native, Jest.",
     tags: ["React Native", "Jest"],
-    imagem: "/imagens/iweather.png",
+    imagem: "/imagens/iweather.webp",
     Link: "",
     LinkGit: "https://github.com/LucasHARosa/IWeather",
     tipo: ["mobile", "academicos"],
@@ -231,7 +263,7 @@ export const listaProjetos: ProjetosProps[] = [
     descricao:
       "App mobile de quiz sobre programação, com perguntas separadas por linguagem e progressão de dificuldade. Projeto de estudo focado em navegação, estado local e componentização com Native Base. Stack: React Native, Native Base.",
     tags: ["React Native", "Native Base"],
-    imagem: "/imagens/quizprogram.png",
+    imagem: "/imagens/quizprogram.webp",
     Link: "",
     LinkGit: "https://github.com/LucasHARosa/Quiz-Programing",
     tipo: ["mobile", "academicos"],
@@ -242,7 +274,7 @@ export const listaProjetos: ProjetosProps[] = [
     descricao:
       "Aplicação web de controle financeiro pessoal: cadastro de entradas e saídas, categorização das transações e resumo do saldo. Projeto de estudo com foco em formulários, filtros e consumo de API. Stack: React, TypeScript, json-server.",
     tags: ["React", "TypeScript", "json-server"],
-    imagem: "/imagens/dt_money.png",
+    imagem: "/imagens/dt_money.webp",
     Link: "",
     LinkGit: "https://github.com/LucasHARosa/DT-Money",
     tipo: ["frontend", "academicos"],
@@ -281,59 +313,45 @@ export const listaProjetos: ProjetosProps[] = [
     tipo: ["frontend", "academicos"],
   },
   {
-    id: 22,
-    titulo: "Feed de notícias",
-    descricao:
-      "Interface de feed social com publicações, comentários e reações. Projeto de estudo com foco em composição de componentes e tipagem de props. Stack: React, TypeScript.",
-    tags: ["React", "TypeScript"],
-    imagem: "/imagens/telaInicial.png",
-    Link: "https://lucasharosa.github.io/Ignite-Feed/",
-    LinkGit: "https://github.com/LucasHARosa/Ignite-Feed",
-    tipo: ["frontend", "academicos"],
-  },
-  {
     id: 18,
-    titulo: "Redes Neurais: Classificação",
+    titulo: "IA: Classificação",
     descricao:
       "Projeto acadêmico de classificação com redes neurais: comparação de arquiteturas e hiperparâmetros e avaliação por métricas de acurácia sobre um conjunto de dados rotulado. Stack: Python, Redes Neurais.",
     tags: ["Python", "Redes Neurais"],
-    imagem:
-      "https://static.imasters.com.br/wp-content/uploads/2016/06/redes-1.png",
+    imagem: "/imagens/ia-classificacao.webp",
     Link: "",
     LinkGit: "https://github.com/LucasHARosa/IA-Classification",
     tipo: ["ia", "academicos"],
   },
   {
     id: 19,
-    titulo: "Redes Neurais: Regressão",
+    titulo: "IA: Regressão",
     descricao:
       "Projeto acadêmico de regressão com redes neurais para previsão de valores contínuos, cobrindo treinamento, validação e análise do erro do modelo. Stack: Python, Redes Neurais.",
     tags: ["Python", "Redes Neurais"],
-    imagem:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXAcZTGYRe0OSumsIhXkiXB44sVkhC-X64ig&usqp=CAU",
+    imagem: "/imagens/ia-regressao.webp",
     Link: "",
     LinkGit: "https://github.com/LucasHARosa/IA-Regression",
     tipo: ["ia", "academicos"],
   },
   {
     id: 20,
-    titulo: "Redes Neurais Convolucionais",
+    titulo: "IA: Redes Convolucionais",
     descricao:
       "Projeto acadêmico de redes neurais convolucionais aplicadas a imagens: extração de características, classificação e avaliação dos mapas de ativação. Stack: Python, CNN.",
     tags: ["Python", "Redes Neurais", "CNN"],
-    imagem:
-      "https://www.sakurai.dev.br/assets/images/posts/2017-12-20-cnn-mapreduce.png",
+    imagem: "/imagens/ia-convolucao.webp",
     Link: "",
     LinkGit: "https://github.com/LucasHARosa/IA-Convolution",
     tipo: ["ia", "academicos"],
   },
   {
     id: 21,
-    titulo: "Redes Neurais com Ruído",
+    titulo: "IA: Robustez a Ruído",
     descricao:
       "Estudo acadêmico sobre a robustez de redes neurais a ruído: aplicação de diferentes tipos e intensidades de ruído nas entradas e medição da degradação da acurácia do modelo. Stack: Python, CNN.",
     tags: ["CNN", "Redes Neurais", "Ruído"],
-    imagem: "/imagens/ruidos.PNG",
+    imagem: "/imagens/ia-ruido.webp",
     Link: "",
     LinkGit: "https://github.com/LucasHARosa/IA-Ruidos",
     tipo: ["ia", "academicos"],
@@ -360,7 +378,7 @@ export const projetoCategorias: ProjetoCategoria[] = [
 ];
 
 /** Ordem dos projetos no carrossel da Home (ids marcados com "principais"). */
-const ORDEM_DESTAQUES = [3, 7, 5, 4, 25]; // SporTickets, Cortex, Nacional Go, Base 3, RosaBet
+const ORDEM_DESTAQUES = [27, 3, 7, 4, 25]; // Alto, SporTickets, Cortex, Base 3, RosaBet
 
 export const listaDestaques: ProjetosProps[] = listaProjetos
   .filter((p) => p.tipo.includes("principais"))
@@ -442,6 +460,19 @@ export const listaSkills: SkillProps[] = [
     ],
   },
   {
+    id: "flutter",
+    titulo: "Flutter",
+    camada: "Mobile",
+    description:
+      "Manutenção e evolução de aplicativos em Flutter, com integração às APIs dos sistemas que eles atendem.",
+    tecnologiasAxiliares: [
+      "Dart",
+      "Material Design",
+      "Android",
+      "iOS",
+    ],
+  },
+  {
     id: "nestjs",
     titulo: "NestJS",
     camada: "Back-end",
@@ -463,15 +494,32 @@ export const listaSkills: SkillProps[] = [
     titulo: "Java",
     camada: "Back-end",
     description:
-      "Desenvolvimento back-end com Java e Spring Boot: APIs REST, regras de negócio, integração entre sistemas e persistência com JPA. Experiência em contextos industriais, fintech e sistemas governamentais.",
+      "Desenvolvimento back-end com Java, Spring Boot e Quarkus: APIs REST, regras de negócio, integração orientada a eventos e persistência com JPA. Experiência em sistemas internos, industriais e governamentais.",
     tecnologiasAxiliares: [
       "Spring Boot",
+      "Quarkus",
       "Spring Web",
       "Spring Data JPA",
       "Spring Security",
       "Hibernate",
+      "Kafka",
       "PostgreSQL",
       "DB2",
+    ],
+  },
+  {
+    id: "php",
+    titulo: "PHP",
+    camada: "Back-end",
+    description:
+      "Back-end com PHP e Laravel: APIs, fluxos de contratação e checkout, integração com gateways de pagamento, filas e evolução de sistemas legados em produção.",
+    tecnologiasAxiliares: [
+      "Laravel",
+      "Eloquent",
+      "Composer",
+      "MySQL",
+      "PostgreSQL",
+      "RabbitMQ",
     ],
   },
   {
@@ -541,6 +589,19 @@ export const listaSkills: SkillProps[] = [
     ],
   },
   {
+    id: "angular",
+    titulo: "Angular",
+    camada: "Web",
+    description:
+      "Evolução de sistemas em Angular, das versões mais recentes (21 e 22) a legados no Angular 10: novas funcionalidades, correções e melhorias de segurança.",
+    tecnologiasAxiliares: [
+      "TypeScript",
+      "RxJS",
+      "Angular CLI",
+      "Angular Router",
+    ],
+  },
+  {
     id: "typescript",
     titulo: "TypeScript",
     camada: "Web e Back-end",
@@ -582,7 +643,10 @@ export const dadosEInfra: { titulo: string; itens: string[] }[] = [
     itens: [
       "Docker",
       "Kubernetes",
+      "AWS",
+      "GCP",
       "RabbitMQ",
+      "Kafka",
       "CI/CD",
       "Git",
       "Testes automatizados",
@@ -599,7 +663,10 @@ export const dadosEInfra: { titulo: string; itens: string[] }[] = [
  * que já existem — nada é escrito à mão lá.
  */
 const skillMatchers: Record<string, string[]> = {
-  java: ["Java", "Spring Boot"],
+  java: ["Java", "Spring Boot", "Quarkus"],
+  php: ["PHP", "Laravel"],
+  angular: ["Angular"],
+  flutter: ["Flutter"],
   nodejs: ["Node.js", "NodeJS", "NestJS"],
   nestjs: ["NestJS"],
   python: ["Python", "Django", "FastAPI"],
@@ -626,9 +693,14 @@ export function ondeUsei(skillId: string) {
     tags.some((tag) => termos.includes(normalizar(tag)));
 
   return {
-    empresas: listaExperiencias
-      .filter((exp) => combina(exp.tags))
-      .map((exp) => exp.subtitle),
+    // Set: a mesma empresa pode aparecer em mais de um cargo
+    empresas: [
+      ...new Set(
+        listaExperiencias
+          .filter((exp) => combina(exp.tags))
+          .map((exp) => exp.subtitle),
+      ),
+    ],
     projetos: listaProjetos
       .filter((projeto) => combina(projeto.tags))
       .map((projeto) => projeto.titulo),
@@ -638,105 +710,158 @@ export function ondeUsei(skillId: string) {
 export interface ExperienciaProps {
   title: string;
   subtitle: string;
+  /** Período no formato "mês ano – mês ano". */
+  period: string;
   description: string;
+  highlights: string[];
   tags: string[];
 }
 
+/** Espelha o LinkedIn: um item por cargo, do mais recente ao mais antigo. */
 export const listaExperiencias: ExperienciaProps[] = [
   {
-    title: "Founder & Desenvolvedor Full-Stack · Back-end, Web e Mobile",
-    subtitle: "OctoLuna",
+    title: "Desenvolvedor Full Stack",
+    subtitle: "R5 Inteligência Digital",
+    period: "out 2026 – atual",
     description:
-      "Presto serviços de desenvolvimento pela minha própria software house. Atuo na arquitetura e no desenvolvimento de APIs REST, integrações com serviços externos, gateways de pagamento (Pagar.me, Mercado Pago), automações de processos, modelagem de banco de dados e deploy em cloud (Heroku, Vercel, AWS S3), além das aplicações web e mobile que consomem essas APIs.",
-    tags: [
-      "NestJS",
-      "Node.js",
-      "Next.js",
-      "React Native",
-      "PostgreSQL",
-      "Docker",
+      "Responsável pela manutenção evolutiva de 16 sistemas internos, com foco em disponibilidade, segurança e qualidade técnica.",
+    highlights: [
+      "Mantenho e evoluo os sistemas com Java (Spring Boot e Quarkus), PHP/Laravel e Go no back-end, Angular no front-end web e Flutter.",
+      "Evoluo o front-end de 13 sistemas em Angular, das versões mais recentes (21 e 22) a legados no Angular 10, com novas funcionalidades, correções e melhorias de segurança.",
+      "Elevei o SLA dos sistemas de 95% para 99,8% e reduzi em cerca de 40% os incidentes em produção.",
+      "Implementei integração orientada a eventos com Kafka e padronizei o deploy em Kubernetes, reduzindo em cerca de 50% o tempo de deploy.",
+      "Reforcei a segurança das aplicações, eliminando 100% das vulnerabilidades críticas apontadas nas análises de segurança.",
     ],
+    tags: ["Java", "Spring Boot", "Quarkus", "PHP", "Laravel", "Go", "Angular", "Flutter", "Kafka", "Kubernetes"],
   },
   {
-    title: "Desenvolvedor Full-Stack · Arquitetura, APIs e Web",
-    subtitle: "Power Pick",
+    title: "Desenvolvedor Full Stack",
+    subtitle: "PowerPick",
+    period: "jan 2026 – nov 2026",
     description:
-      "Responsável pela arquitetura e pelo desenvolvimento de uma plataforma de comparação de tarifas e serviços de energia. No back-end em NestJS, defini a estrutura em módulos, as APIs REST, as regras de negócio da comparação e a modelagem de dados, usando Redis para cache das consultas e integrações com provedores externos. No front-end, estruturei a aplicação em Next.js com SSR e SEO, participando das decisões técnicas do produto. Integrei também um chatbot que orienta o usuário e o direciona aos fluxos relevantes.",
-    tags: ["NestJS", "Node.js", "Next.js", "PostgreSQL", "Redis", "TypeScript"],
-  },
-  {
-    title: "Desenvolvedor Full-Stack · Fintech, Pagamentos e Web",
-    subtitle: "DubPay",
-    description:
-      "Desenvolvimento e manutenção de uma fintech de pagamentos. Atuei nos fluxos de checkout, no processamento e na conciliação de transações e nas integrações com gateways, trabalhando no back-end em Java e PHP/Laravel e nas aplicações web em React e Next.js. Mensageria com RabbitMQ para o processamento assíncrono das transações, containers com Docker e Kubernetes, monitoramento das aplicações e pipelines de CI/CD. Participei também da migração da infraestrutura da AWS para o GCP com o serviço em produção.",
-    tags: [
-      "Java",
-      "PHP",
-      "Laravel",
-      "Next.js",
-      "React",
-      "RabbitMQ",
-      "Docker",
-      "Kubernetes",
-      "CI/CD",
+      "Plataforma de comparação de tarifas e serviços de energia, em que fui responsável pela arquitetura e pelo desenvolvimento de ponta a ponta.",
+    highlights: [
+      "Defini a arquitetura API-first em Node.js e NestJS, consumida por parceiros e concessionárias, com acesso multiempresa: credenciais por parceiro, isolamento de dados (multi-tenant), RBAC e LGPD.",
+      "Modelei o banco em PostgreSQL desde o início do produto e usei Redis para cache, reduzindo em cerca de 70% o tempo de resposta das comparações.",
+      "Desenvolvi web scraping das tarifas de mais de 10 concessionárias e o front-end em Next.js com SSR e SEO.",
+      "Integrei um chatbot com LLM em produção, com proteção contra prompt injection, restrição de escopo e tool calling.",
+      "Escrevi testes com Jest no pipeline de CI, com cerca de 70% de cobertura nas regras de negócio.",
     ],
+    tags: ["Node.js", "NestJS", "Next.js", "TypeScript", "PostgreSQL", "Redis", "LLM", "Jest", "CI/CD"],
   },
   {
-    title: "Desenvolvedor Full-Stack · Web, Mobile e Automações",
+    title: "Desenvolvedor Full Stack",
     subtitle: "Nacional GO",
+    period: "jul 2025 – jan 2026",
     description:
-      "Desenvolvi e mantive o sistema web interno da empresa de logística veicular: back-end em PHP, front-end em React, novas funcionalidades, ajustes de regras de negócio e integrações entre sistemas. Desenvolvi também o aplicativo dos motoristas em React Native, usado na operação de transporte, e automações de processos internos com N8N e IA. Criei uma solução de OCR para leitura e conferência de placas dos veículos da operação e atuei na liderança técnica do e-commerce da empresa.",
-    tags: ["PHP", "React", "React Native", "N8N", "OCR", "MySQL"],
-  },
-  {
-    title: "Desenvolvedor Full-Stack · Back-end, Web e Mobile",
-    subtitle: "Grupo Bseen",
-    description:
-      "Desenvolvimento do MVP de uma plataforma de gestão de energia. No back-end em FastAPI, criei endpoints, regras de negócio, autenticação, integrações com serviços externos, fluxos de pagamento e leitura de faturas com OCR. No front-end e no mobile, implementei os painéis administrativos e as telas que consomem essas APIs.",
-    tags: ["FastAPI", "Python", "React", "React Native", "OCR", "PostgreSQL"],
-  },
-  {
-    title: "Desenvolvedor Full-Stack · Back-end e Mobile",
-    subtitle: "MarjoSports",
-    description:
-      "No back-end, trabalhei com Python/Django na evolução dos microsserviços da plataforma, nas integrações com APIs e nas regras de negócio, implementando comunicação em tempo real com WebSockets e Server-Sent Events (SSE) para a atualização contínua dos dados. No mobile, mantive os apps existentes em Kotlin e fui responsável pela criação do novo aplicativo em React Native, substituindo a base defasada.",
-    tags: [
-      "Python",
-      "Django",
-      "Microsserviços",
-      "React Native",
-      "Kotlin",
-      "WebSocket",
-      "SSE",
+      "E-commerce e sistemas web de uma empresa de logística veicular, com liderança técnica do canal digital.",
+    highlights: [
+      "Liderei as decisões técnicas e estratégicas do e-commerce, criando um canal digital que gera cerca de 80 leads por dia.",
+      "Desenvolvi os fluxos de aquisição, contratação e pagamento com PHP e React, integrando 2 gateways de pagamento (Pix, cartão e boleto).",
+      "Implementei SEO, GEO e rastreamento de conversões, com cerca de 40% mais tráfego orgânico em 6 meses, e Sentry no front-end, com cerca de 40% menos erros em produção.",
+      "Automatizei processos internos com IA e n8n, economizando cerca de 15 horas por semana de trabalho manual.",
     ],
+    tags: ["PHP", "React", "Pagamentos", "SEO", "Sentry", "n8n"],
   },
   {
-    title: "Desenvolvedor Mobile · Arquitetura React Native e IoT",
+    title: "Desenvolvedor Mobile",
+    subtitle: "Nacional GO",
+    period: "set 2024 – jul 2025",
+    description:
+      "Aplicativo de acompanhamento de cargas usado pelos motoristas da operação logística.",
+    highlights: [
+      "Desenvolvi em React Native o app usado por cerca de 2.000 motoristas, publicado nas lojas Android e iOS, com acompanhamento de cargas em tempo real, geolocalização e recálculo de rotas.",
+      "Reduzi em cerca de 30% os chamados de suporte manual com o acompanhamento em tempo real.",
+      "Criei uma solução de OCR para leitura de placas, reduzindo a conferência de cerca de 5 minutos para menos de 1 minuto por veículo.",
+    ],
+    tags: ["React Native", "Android", "iOS", "Geolocalização", "OCR"],
+  },
+  {
+    title: "Desenvolvedor Full Stack",
+    subtitle: "DubPay",
+    period: "mar 2025 – out 2025",
+    description:
+      "Fintech de pagamentos com gateway próprio, em que atuei em checkout, pagamentos, conciliação e validação de usuários.",
+    highlights: [
+      "Desenvolvi serviços back-end, front-end e microsserviços com Node.js, React/Next.js, PHP/Laravel e RabbitMQ, em APIs que movimentam cerca de 100 mil transações por dia.",
+      "Implementei webhooks idempotentes e processamento assíncrono, reduzindo em cerca de 30% as divergências na conciliação.",
+      "Reestruturei a validação de usuários (KYC e antifraude) e participei da auditoria do software do gateway.",
+      "Modernizei o front-end com nova identidade visual, cerca de 60% mais desempenho e testes em Vitest.",
+      "Participei da migração da AWS para o GCP sem indisponibilidade para os clientes, com Docker, Kubernetes e CI/CD.",
+    ],
+    tags: ["Node.js", "PHP", "Laravel", "React", "Next.js", "RabbitMQ", "Docker", "Kubernetes", "AWS", "GCP", "CI/CD"],
+  },
+  {
+    title: "Desenvolvedor Full Stack",
+    subtitle: "MarjoSports",
+    period: "jan 2024 – set 2024",
+    description:
+      "Plataforma esportiva com apps em produção e back-end em microsserviços.",
+    highlights: [
+      "Desenvolvi do zero um novo app em React Native, substituindo uma base legada, e mantive 3 apps em produção.",
+      "Evoluí os microsserviços em Python/Django, com pagamentos, conciliação e tempo real via WebSockets e SSE, suportando picos de cerca de 10 mil usuários simultâneos.",
+      "Reestruturei os contratos das APIs, simplificando o consumo pelos apps, e escrevi testes com Jest.",
+    ],
+    tags: ["Python", "Django", "Microsserviços", "React Native", "WebSocket", "SSE", "Jest"],
+  },
+  {
+    title: "Desenvolvedor Mobile",
     subtitle: "Grupo Orion",
+    period: "fev 2023 – jan 2024",
     description:
-      "Desenvolvi e defini a arquitetura de aplicações mobile cross-platform para automação predial e IoT. Os apps consomem dados de sensores em tempo real e exibem métricas operacionais das áreas monitoradas. Atuei na estrutura dos projetos, nas interfaces, na integração com as APIs de telemetria, no tratamento dos dados em tempo real e na publicação nas lojas Android e iOS.",
-    tags: ["React Native", "Expo", "IoT", "TypeScript", "Android", "iOS"],
+      "Aplicações mobile para monitoramento de automação predial e dispositivos IoT.",
+    highlights: [
+      "Liderei tecnicamente o desenvolvimento dos apps em React Native e Expo, com dados de sensores em tempo real integrados às APIs de telemetria na Azure.",
+      "Configurei repositório e pipeline de build no Azure DevOps, com testes em Jest.",
+      "Publiquei os apps nas lojas Android e iOS, entre eles o Cortex.",
+    ],
+    tags: ["React Native", "Expo", "IoT", "Azure", "CI/CD", "Jest"],
   },
   {
-    title: "Desenvolvedor Full-Stack · Back-end Java e Mobile",
+    title: "Desenvolvedor Full Stack",
     subtitle: "Asset Tecnologia e Dados",
+    period: "mai 2022 – dez 2023",
     description:
-      "Sistema de gestão industrial voltado à otimização de processos de chão de fábrica. No back-end com Java e Spring Boot, criei e mantive APIs REST, implementei regras de negócio e integrações entre sistemas. No mobile, desenvolvi funcionalidades em React Native para os operadores de fábrica, integrando com sensores e equipamentos industriais.",
-    tags: ["Java", "Spring Boot", "React Native", "MySQL", "APIs REST"],
+      "Sistema de gestão industrial voltado aos processos de fábrica.",
+    highlights: [
+      "Desenvolvi APIs e regras de negócio em Java/Spring Boot para um sistema de gestão industrial, com integração entre sistemas.",
+      "Implementei funcionalidades mobile em React Native, ampliando o acesso aos processos da fábrica.",
+    ],
+    tags: ["Java", "Spring Boot", "React Native", "APIs REST"],
   },
   {
-    title: "Estagiário · Back-end Java e Dados",
+    title: "Estagiário em Desenvolvimento",
     subtitle: "Ministério das Comunicações",
+    period: "mai 2021 – mai 2022",
     description:
-      "Atuei no programa de inclusão de internet em escolas públicas de áreas afastadas. Desenvolvi e mantive serviços back-end em Java para os sistemas do programa e trabalhei na integração e consolidação de bases de dados com Python e SQL, além de relatórios em Power BI para apoiar a tomada de decisão.",
-    tags: ["Java", "Python", "SQL", "PostgreSQL", "Power BI"],
+      "Programa de conectividade em escolas públicas.",
+    highlights: [
+      "Desenvolvi soluções back-end em Java para os sistemas do programa.",
+      "Automatizei a análise e a integração de bases de dados com Python e SQL, mapeando a conexão e a estrutura das escolas para apoiar as decisões de implementação.",
+    ],
+    tags: ["Java", "Python", "SQL"],
   },
   {
-    title: "Desenvolvedor de Projetos · Automação, IoT e Embarcados",
+    title: "Desenvolvedor de Projetos",
     subtitle: "Mecajun",
+    period: "jan 2020 – jul 2021",
     description:
-      "Projetos de automação residencial e predial com microcontroladores, sensores e dispositivos integrados. Cobri o ciclo completo: levantamento de requisitos, prototipação, desenvolvimento de firmware em C/C++, testes e entrega.",
-    tags: ["C++", "IoT", "Microcontroladores", "Arduino", "Automação"],
+      "Automação residencial e predial na empresa júnior de Engenharia Mecatrônica da UnB.",
+    highlights: [
+      "Desenvolvi projetos de automação residencial e predial com microcontroladores, sensores e firmware em C/C++, do levantamento de requisitos à entrega.",
+    ],
+    tags: ["C++", "IoT", "Microcontroladores", "Automação"],
+  },
+  {
+    title: "Analista de Negócios",
+    subtitle: "Mecajun",
+    period: "jul 2019 – dez 2020",
+    description:
+      "Atendimento a clientes e gestão de contratos e projetos.",
+    highlights: [
+      "Levantei requisitos com clientes e acompanhei contratos e projetos, traduzindo necessidades de negócio em soluções técnicas.",
+    ],
+    tags: ["Requisitos", "Gestão de projetos"],
   },
 ];
 

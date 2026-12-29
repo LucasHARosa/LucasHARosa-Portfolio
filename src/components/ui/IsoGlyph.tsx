@@ -329,6 +329,77 @@ const scenes: Record<string, Scene> = {
     },
   },
 
+  // Middlewares do Laravel: a requisição atravessa as camadas até a aplicação
+  php: {
+    dur: 3.6,
+    rest: 0.42,
+    draw(g, t) {
+      [-1.5, -0.5, 0.5].forEach((x) => {
+        g.box([x, -0.95, 0], [0.12, 1.9, 1.9]);
+        g.poly([
+          [x + 0.12, -0.4, 0.5],
+          [x + 0.12, 0.4, 0.5],
+          [x + 0.12, 0.4, 1.3],
+          [x + 0.12, -0.4, 1.3],
+          [x + 0.12, -0.4, 0.5],
+        ]);
+      });
+      g.box([1.7, -0.7, 0.2], [1.1, 1.4, 1.4]);
+      const x = -2.5 + 4.1 * ease(seg(t, 0.05, 0.85));
+      g.alpha(window01(t, 0, 0.85, 0.08)).accent(true);
+      g.cube([x, 0, 0.7], 0.42);
+      g.alpha(1).accent(false);
+    },
+  },
+
+  // Árvore de componentes: dados descem por input e eventos sobem por output
+  angular: {
+    dur: 4,
+    rest: 0.2,
+    draw(g, t) {
+      const top: P3 = [0, 0, 2.2];
+      const leaves: [number, number][] = [
+        [-1.4, 1.4],
+        [0.9, 0.9],
+        [1.4, -1.4],
+      ];
+      g.cube(top, 0.9);
+      leaves.forEach(([x, y]) => {
+        g.line(top, [x, y, 0.7]);
+        g.cube([x, y, 0], 0.7);
+      });
+      const u = 0.5 - 0.5 * Math.cos(TAU * t);
+      g.accent(true);
+      leaves.forEach(([x, y]) => g.cube([x * u, y * u, 2.1 - 1.4 * u], 0.24));
+      g.accent(false);
+    },
+  },
+
+  // Widgets: a tela é uma pilha de camadas que se separa e se recompõe
+  flutter: {
+    dur: 4.5,
+    rest: 0.5,
+    draw(g, t) {
+      const open = 0.5 - 0.5 * Math.cos(TAU * t);
+      const plate = (x0: number, y0: number, x1: number, y1: number, z: number) =>
+        g.poly([
+          [x0, y0, z],
+          [x1, y0, z],
+          [x1, y1, z],
+          [x0, y1, z],
+          [x0, y0, z],
+        ]);
+      g.box([-0.95, -1.7, 0], [1.9, 3.4, 0.18]);
+      plate(-0.75, -1.45, 0.75, 1.45, 0.2 + 0.6 * open);
+      const z = 0.22 + 1.2 * open;
+      plate(-0.6, -1.3, 0.6, -0.35, z);
+      plate(-0.6, -0.15, 0.6, 0.45, z);
+      g.accent(true);
+      plate(-0.6, 0.7, 0.6, 1.2, 0.24 + 1.9 * open);
+      g.accent(false);
+    },
+  },
+
   // Dados: barras de um gráfico mudando de valor
   python: {
     dur: 4,

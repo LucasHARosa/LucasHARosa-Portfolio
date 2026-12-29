@@ -98,7 +98,7 @@ export function ProjectsRating() {
 
                 <div className="mt-8 grid grid-cols-2 border-y border-line">
                   <div className="py-3 pr-4">
-                    <p className="text-[0.9375rem] text-ink">{projeto.tags.slice(0, 3).join(", ")}</p>
+                    <p className="text-[0.9375rem] text-ink">{projeto.tags.filter((t) => t !== "Projeto Real").slice(0, 3).join(", ")}</p>
                     <p className="text-[0.8125rem] text-dim">Stack principal</p>
                   </div>
                   <div className="border-l border-line py-3 pl-4">
