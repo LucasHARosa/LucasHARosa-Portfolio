@@ -65,8 +65,8 @@ export const listaProjetos: ProjetosProps[] = [
     id: 27,
     titulo: "Alto",
     descricao:
-      "Plataforma digital de compra, venda e transporte de veículos em todo o Brasil. O cliente cota, contrata, paga e acompanha o transporte online, e a plataforma está evoluindo para um marketplace de carros, com anúncios e serviços para quem compra e vende. Atuo no back-end e no front-end. Stack: Next.js, React.",
-    tags: ["Projeto Real", "NextJs", "React"],
+      "Plataforma digital de compra, venda e transporte de veículos em todo o Brasil. O cliente cota, contrata, paga e acompanha o transporte online, e a plataforma está evoluindo para um marketplace de carros, com anúncios e serviços para quem compra e vende. Atuo no back-end em Node.js e no front-end em Next.js. Stack: Node.js, Next.js, React.",
+    tags: ["Projeto Real", "NodeJS", "NextJs", "React"],
     imagem: "/imagens/alto.webp",
     Link: "https://alto.com.br/",
     LinkGit: "",

@@ -206,9 +206,9 @@ Docker · Kubernetes · AWS · GCP · RabbitMQ · Kafka · CI/CD · Git · Teste
 ### Alto
 *Back-end e Front-end · Mobilidade · Projeto real* · [alto.com.br](https://alto.com.br/)
 
-Plataforma digital de compra, venda e transporte de veículos em todo o Brasil. O cliente cota, contrata, paga e acompanha o transporte online, e a plataforma está evoluindo para um marketplace de carros, com anúncios e serviços para quem compra e vende. Atuo no back-end e no front-end.
+Plataforma digital de compra, venda e transporte de veículos em todo o Brasil. O cliente cota, contrata, paga e acompanha o transporte online, e a plataforma está evoluindo para um marketplace de carros, com anúncios e serviços para quem compra e vende. Atuo no back-end em Node.js e no front-end em Next.js.
 
-`Next.js` `React`
+`Node.js` `Next.js` `React`
 
 ### SporTickets
 *Full-Stack · Projeto real* · [sportickets.com.br](https://www.sportickets.com.br/)
