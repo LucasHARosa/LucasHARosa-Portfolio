@@ -204,9 +204,9 @@ Docker · Kubernetes · AWS · GCP · RabbitMQ · Kafka · CI/CD · Git · Teste
 ## Projetos em destaque
 
 ### Alto
-*Full-Stack · Mobilidade · Projeto real* · [alto.com.br](https://alto.com.br/)
+*Back-end e Front-end · Mobilidade · Projeto real* · [alto.com.br](https://alto.com.br/)
 
-Plataforma digital de compra, venda e transporte de veículos em todo o Brasil. O cliente cota, contrata, paga e acompanha o transporte online, e a plataforma está evoluindo para um marketplace de carros, com anúncios e serviços para quem compra e vende.
+Plataforma digital de compra, venda e transporte de veículos em todo o Brasil. O cliente cota, contrata, paga e acompanha o transporte online, e a plataforma está evoluindo para um marketplace de carros, com anúncios e serviços para quem compra e vende. Atuo no back-end e no front-end.
 
 `Next.js` `React`
 
@@ -285,11 +285,11 @@ App de controle de acesso publicado nas lojas, usado para gerenciar permissões 
 `React Native` `Expo`
 
 ### Rosa Studio
-*Front-end · Estúdio de sites* · [rosastudio.com.br](https://rosastudio.com.br/)
+*Full-Stack · Estúdio de sites* · [rosastudio.com.br](https://rosastudio.com.br/)
 
-Meu estúdio de sites e páginas de vendas sob medida, com exemplos navegáveis por nicho, edição ao vivo das páginas de vendas e blog, com foco em velocidade e SEO.
+Meu estúdio de sites e páginas de vendas sob medida, com exemplos navegáveis por nicho, edição ao vivo das páginas de vendas e blog, com foco em velocidade e SEO. Desenvolvi o back-end em NestJS e o front-end em Next.js.
 
-`Next.js` `React`
+`NestJS` `Next.js` `React`
 
 ### Colli Studio
 *Front-end · Página de vendas* · [collistudio.com.br](https://www.collistudio.com.br/)

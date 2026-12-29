@@ -65,12 +65,12 @@ export const listaProjetos: ProjetosProps[] = [
     id: 27,
     titulo: "Alto",
     descricao:
-      "Plataforma digital de compra, venda e transporte de veículos em todo o Brasil. O cliente cota, contrata, paga e acompanha o transporte online, e a plataforma está evoluindo para um marketplace de carros, com anúncios e serviços para quem compra e vende. Stack: Next.js, React.",
+      "Plataforma digital de compra, venda e transporte de veículos em todo o Brasil. O cliente cota, contrata, paga e acompanha o transporte online, e a plataforma está evoluindo para um marketplace de carros, com anúncios e serviços para quem compra e vende. Atuo no back-end e no front-end. Stack: Next.js, React.",
     tags: ["Projeto Real", "NextJs", "React"],
     imagem: "/imagens/alto.webp",
     Link: "https://alto.com.br/",
     LinkGit: "",
-    tipo: ["principais", "fullstack", "frontend"],
+    tipo: ["principais", "fullstack", "backend", "frontend"],
   },
   {
     id: 3,
@@ -115,12 +115,12 @@ export const listaProjetos: ProjetosProps[] = [
     id: 28,
     titulo: "Rosa Studio",
     descricao:
-      "Meu estúdio de sites e páginas de vendas sob medida, para empresas e para quem vende cursos e produtos digitais. O site reúne exemplos navegáveis por nicho, edição ao vivo das páginas de vendas e blog, com foco em velocidade e SEO. Stack: Next.js, React.",
-    tags: ["Projeto Real", "NextJs", "React", "SEO"],
+      "Meu estúdio de sites e páginas de vendas sob medida, para empresas e para quem vende cursos e produtos digitais. O site reúne exemplos navegáveis por nicho, edição ao vivo das páginas de vendas e blog, com foco em velocidade e SEO. Desenvolvi o back-end em NestJS e o front-end em Next.js. Stack: NestJS, Next.js, React.",
+    tags: ["Projeto Real", "NestJS", "NextJs", "React", "SEO"],
     imagem: "/imagens/rosastudio.webp",
     Link: "https://rosastudio.com.br/",
     LinkGit: "",
-    tipo: ["frontend"],
+    tipo: ["fullstack", "backend", "frontend"],
   },
   {
     id: 29,
@@ -163,7 +163,7 @@ export const listaProjetos: ProjetosProps[] = [
     descricao:
       "Sistema de gestão acadêmica para escolas e cursos: cadastro de turmas e alunos, acompanhamento de desempenho e geração de relatórios com LLM a partir das avaliações e informações dos alunos. Atuei nas APIs em NestJS e na modelagem das entidades acadêmicas, além das interfaces em React. Stack: NestJS, React, TypeScript.",
     tags: ["Projeto Real", "React", "NestJS"],
-    imagem: "/imagens/base3.png",
+    imagem: "/imagens/base3.webp",
     Link: "https://base3edu.com.br/",
     LinkGit: "",
     LinkGoogle: "",
@@ -176,7 +176,7 @@ export const listaProjetos: ProjetosProps[] = [
     descricao:
       "Sistema web para pagamento de contas de energia e aquisição de vales-energia, com painel para empresas parceiras cadastrarem e acompanharem campanhas. Atuei no back-end em Node.js e no front-end em React com Vite. Stack: Node.js, React, Vite.",
     tags: ["Projeto Real", "React", "Vite", "NodeJS"],
-    imagem: "/imagens/valeenergia.png",
+    imagem: "/imagens/valeenergia.webp",
     Link: "",
     LinkGit: "",
     LinkGoogle: "",
@@ -296,9 +296,9 @@ export const listaProjetos: ProjetosProps[] = [
     descricao:
       "E-commerce de cafés com catálogo, carrinho, cálculo do pedido, escolha da forma de pagamento e endereço de entrega. Projeto de estudo com foco em estado global do carrinho e validação de formulários. Stack: React, TypeScript.",
     tags: ["React", "TypeScript"],
-    imagem: "/imagens/coffe_deliveryHome.png",
+    imagem: "/imagens/coffeedelivery.webp",
     Link: "https://lucasharosa.github.io/Coffee-Delivery/",
-    LinkGit: "https://github.com/LucasHARosa/Coffe-Delivery",
+    LinkGit: "https://github.com/LucasHARosa/Coffee-Delivery",
     tipo: ["frontend", "academicos"],
   },
   {
@@ -307,7 +307,7 @@ export const listaProjetos: ProjetosProps[] = [
     descricao:
       "Jogo de adivinhação de palavras no estilo Termo/Wordle, com validação das tentativas e feedback visual por letra a cada rodada. Stack: Next.js, React, TypeScript.",
     tags: ["NextJs", "TypeScript", "React"],
-    imagem: "/imagens/Enigm.png",
+    imagem: "/imagens/enigm.webp",
     Link: "https://enigm.vercel.app/",
     LinkGit: "https://github.com/LucasHARosa/Enigm",
     tipo: ["frontend", "academicos"],
